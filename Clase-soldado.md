@@ -7,7 +7,7 @@
     var vida: Int=0
 ```
 
-Según los requisitos, los soldados debían tener un nombre, una fuerza y una vida. Además, deberán pertenecer a un ejército.
+Según los requisitos, los soldados debían tener un nombre, una fuerza y una vida. Además, deberán pertenecer a un [ejército](https://github.com/ElenaRgC/Entornos_ElenaRodriguez/wiki/Clase-ej%C3%A9rcito#clase-ej%C3%A9rcito).
 ## Constructor
 
 ```
