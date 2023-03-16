@@ -52,8 +52,8 @@ El resto de la función se encuentra bajo un bucle `do()`, que seguirá funciona
 
 ## Clase Soldado
 
-Échale un vistazo a la clase soldado.
+Échale un vistazo a la [clase soldado](https://github.com/ElenaRgC/Entornos_ElenaRodriguez/wiki/Clase-soldado#clase-soldado).
 
 ## Clase Ejército 
 
-Échale un vistazo a la clase ejército.
+Échale un vistazo a la [clase ejército](https://github.com/ElenaRgC/Entornos_ElenaRodriguez/wiki/Clase-ej%C3%A9rcito#clase-ej%C3%A9rcito).
